@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rekhta PDF Downloader — ریختہ کتاب PDF ڈاؤن لوڈ | مفت Telegram Bot</title>
+<meta name="description" content="Rekhta.org کی اردو کتاب کا لنک Telegram bot کو بھیجیں اور پوری کتاب یا منتخب صفحات کی PDF مفت ڈاؤن لوڈ کریں۔ Download any Rekhta Urdu ebook as PDF, free — full book or selected pages.">
+<meta name="keywords" content="Rekhta PDF download, Rekhta book download, Urdu book PDF, Urdu ebook PDF, ریختہ کتاب ڈاؤن لوڈ, اردو کتاب PDF, ریختہ ڈاؤن لوڈر">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://inaamurrahman.github.io/rekhta-pdf-downloader/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rekhta PDF Downloader — ریختہ کتاب PDF ڈاؤن لوڈ">
+<meta property="og:description" content="Rekhta.org کتاب کا لنک بھیجیں، PDF مفت پائیں۔ Send a Rekhta ebook link, get the PDF free on Telegram.">
+<meta property="og:url" content="https://inaamurrahman.github.io/rekhta-pdf-downloader/">
+<meta property="og:image" content="https://inaamurrahman.github.io/rekhta-pdf-downloader/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Rekhta PDF Downloader | ریختہ ڈاؤن لوڈر",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Telegram",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PKR" },
+  "description": "Send any Rekhta.org Urdu ebook link to the Telegram bot and download the full book or selected pages as a PDF, free.",
+  "url": "https://t.me/RekhtaPDFDownloaderBot",
+  "author": { "@type": "Organization", "name": "Ashnab Creations" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Rekhta کتاب PDF میں کیسے ڈاؤن لوڈ کریں؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "Telegram bot @RekhtaPDFDownloaderBot کھولیں، Rekhta.org پر کتاب کا لنک copy کر کے bot کو بھیجیں۔ Bot پوری کتاب کی PDF بنا کر بھیج دے گا۔" }
+    },
+    {
+      "@type": "Question",
+      "name": "کیا صرف چند صفحات بھی مل سکتے ہیں؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "جی ہاں۔ لنک کے ساتھ صفحات کی range لکھیں، مثلاً 1-10 یا 1-3, 5۔ Bot صرف وہی صفحات PDF میں بھیجے گا۔" }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Rekhta PDF Downloader bot free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, the bot is completely free. Send a Rekhta.org ebook link and receive the PDF in Telegram. Large books may arrive in several PDF parts." }
+    },
+    {
+      "@type": "Question",
+      "name": "کیا یہ bot Rekhta.org کا سرکاری bot ہے؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "نہیں۔ یہ Ashnab Creations کا بنایا ہوا آزاد tool ہے اور Rekhta.org سے وابستہ نہیں۔ کتابوں کے حقوق ان کے مصنفین اور ناشرین کے پاس ہیں؛ ذاتی مطالعے کے لیے استعمال کریں۔" }
+    }
+  ]
+}
+</script>
+<style>
+  :root{--green:#073d34;--green2:#0b5a4a;--gold:#d4af37;--cream:#faf6e6;--ink:#1c2b27}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Noto Nastaliq Urdu","Segoe UI",Tahoma,sans-serif;background:var(--cream);color:var(--ink);line-height:2}
+  .en{font-family:"Segoe UI",Tahoma,sans-serif;direction:ltr;text-align:left;line-height:1.7}
+  header{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;text-align:center;padding:56px 20px 64px}
+  header img{width:150px;height:150px;border-radius:28px;border:4px solid var(--gold);margin-bottom:18px}
+  h1{font-size:2.1rem;line-height:1.9}
+  header p{max-width:680px;margin:10px auto 26px;font-size:1.08rem}
+  .cta{display:inline-block;background:var(--gold);color:var(--green);font-weight:700;font-size:1.15rem;
+       padding:14px 38px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  .cta:hover{background:#e6c65a}
+  main{max-width:860px;margin:0 auto;padding:44px 20px 20px}
+  section{margin-bottom:44px}
+  h2{color:var(--green);font-size:1.55rem;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:2px;margin-bottom:16px}
+  ol,ul{padding-right:26px}
+  .en ol,.en ul{padding-right:0;padding-left:26px}
+  code{background:#eee5c8;padding:2px 8px;border-radius:6px;direction:ltr;unicode-bidi:embed;font-size:.95em;word-break:break-all}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid #e4dcc0;border-top:4px solid var(--gold);border-radius:14px;padding:18px}
+  .card h3{color:var(--green);margin-bottom:6px;font-size:1.1rem}
+  .faq details{background:#fff;border:1px solid #e4dcc0;border-radius:12px;padding:14px 18px;margin-bottom:12px}
+  .faq summary{cursor:pointer;font-weight:700;color:var(--green)}
+  .center{text-align:center}
+  footer{background:var(--green);color:#dfe9e4;text-align:center;padding:28px 20px;font-size:.95rem}
+  footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="og-image.png" alt="Rekhta PDF Downloader — ریختہ ڈاؤن لوڈر Telegram bot logo" width="150" height="150">
+  <h1>ریختہ کتاب PDF ڈاؤن لوڈ<br><span class="en" style="display:block">Rekhta PDF Downloader</span></h1>
+  <p>Rekhta.org کی کسی بھی اردو کتاب کا لنک Telegram bot کو بھیجیں، پوری کتاب یا منتخب صفحات کی PDF مفت پائیں — بغیر کسی app یا رجسٹریشن کے۔</p>
+  <a class="cta" href="https://t.me/RekhtaPDFDownloaderBot" rel="noopener">Telegram پر Bot کھولیں — مفت</a>
+  <p class="en center" style="margin-top:16px">Send a Rekhta.org ebook link, get the PDF free in Telegram.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Rekhta کتاب PDF میں کیسے ڈاؤن لوڈ کریں؟</h2>
+    <ol>
+      <li>Telegram میں <a href="https://t.me/RekhtaPDFDownloaderBot" rel="noopener">@RekhtaPDFDownloaderBot</a> کھولیں اور <code>/start</code> دبائیں۔</li>
+      <li><a href="https://www.rekhta.org/ebooks" rel="noopener">Rekhta.org</a> پر اپنی کتاب کھولیں اور اس کا لنک copy کریں، مثلاً:<br>
+        <code>https://www.rekhta.org/ebooks/risala-e-tareefunnabz-basheer-ahmad-gopamawi-ebooks</code></li>
+      <li>لنک bot کو بھیج دیں۔ چند لمحوں میں پوری کتاب کی PDF آ جائے گی۔</li>
+      <li>صرف کچھ صفحات چاہئیں تو لنک کے ساتھ range لکھیں: <code>1-10</code> یا <code>1-3, 5</code>۔</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>خصوصیات</h2>
+    <div class="cards">
+      <div class="card"><h3>پوری کتاب PDF</h3><p>صرف لنک بھیجیں، مکمل اردو کتاب صاف PDF میں ملے گی۔ بڑی کتاب خودکار طور پر حصوں میں آتی ہے۔</p></div>
+      <div class="card"><h3>منتخب صفحات</h3><p><code>1-10</code>، <code>5</code> یا <code>1-3, 5, 20-25</code> — صرف مطلوبہ صفحات ڈاؤن لوڈ کریں، وقت اور ڈیٹا بچائیں۔</p></div>
+      <div class="card"><h3>بالکل مفت</h3><p>نہ فیس، نہ رجسٹریشن، نہ اشتہار۔ Telegram کے اندر ہی سب کچھ، موبائل اور کمپیوٹر دونوں پر۔</p></div>
+      <div class="card"><h3>آسان commands</h3><p><code>/example</code> مثال، <code>/pages</code> صفحات کی رہنمائی، <code>/help</code> مدد، <code>/status</code> bot کی حالت۔</p></div>
+    </div>
+  </section>
+
+  <section class="en" lang="en">
+    <h2>Download Rekhta Urdu Books as PDF — Free</h2>
+    <p>Rekhta.org hosts thousands of Urdu ebooks — poetry, novels, history, religion and literature — but reading them page by page in the browser is slow, and there is no direct PDF download. The <strong>Rekhta PDF Downloader</strong> Telegram bot solves this: paste any Rekhta ebook link and receive the complete book as a clean PDF, or add a page range like <code>1-10</code> to download only the pages you need.</p>
+    <ul>
+      <li>Full Urdu book PDF download from any Rekhta.org ebook link</li>
+      <li>Selected pages only — ranges like <code>1-3, 5, 20-25</code></li>
+      <li>Free, no sign-up, works inside Telegram on phone and desktop</li>
+      <li>Large books are split into manageable PDF parts automatically</li>
+    </ul>
+    <p class="center" style="margin-top:18px"><a class="cta" href="https://t.me/RekhtaPDFDownloaderBot" rel="noopener">Open the Bot on Telegram</a></p>
+  </section>
+
+  <section class="faq">
+    <h2>عام سوالات</h2>
+    <details>
+      <summary>Rekhta کتاب PDF میں کیسے ڈاؤن لوڈ کریں؟</summary>
+      <p>Telegram bot <a href="https://t.me/RekhtaPDFDownloaderBot" rel="noopener">@RekhtaPDFDownloaderBot</a> کھولیں، Rekhta.org پر کتاب کا لنک copy کر کے bot کو بھیجیں۔ Bot پوری کتاب کی PDF بنا کر بھیج دے گا۔</p>
+    </details>
+    <details>
+      <summary>کیا صرف چند صفحات بھی مل سکتے ہیں؟</summary>
+      <p>جی ہاں۔ لنک کے ساتھ صفحات کی range لکھیں، مثلاً <code>1-10</code> یا <code>1-3, 5</code>۔ Bot صرف وہی صفحات PDF میں بھیجے گا۔</p>
+    </details>
+    <details>
+      <summary>کتاب کئی حصوں میں کیوں آتی ہے؟</summary>
+      <p>Telegram کی فائل حد کی وجہ سے بڑی کتابیں خودکار طور پر چند PDF حصوں میں تقسیم ہو جاتی ہیں۔ تمام حصے ترتیب سے آتے ہیں، کوئی صفحہ ضائع نہیں ہوتا۔</p>
+    </details>
+    <details>
+      <summary>کیا یہ bot Rekhta.org کا سرکاری bot ہے؟</summary>
+      <p>نہیں۔ یہ Ashnab Creations کا بنایا ہوا آزاد tool ہے اور Rekhta.org سے وابستہ نہیں۔ کتابوں کے حقوق ان کے مصنفین اور ناشرین کے پاس ہیں؛ براہ کرم ذاتی مطالعے کے لیے استعمال کریں۔</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Rekhta PDF Downloader | ریختہ ڈاؤن لوڈر</strong> — By Ashnab Creations</p>
+  <p><a href="https://t.me/RekhtaPDFDownloaderBot" rel="noopener">t.me/RekhtaPDFDownloaderBot</a> · Not affiliated with Rekhta.org</p>
+</footer>
+
+</body>
+</html>
